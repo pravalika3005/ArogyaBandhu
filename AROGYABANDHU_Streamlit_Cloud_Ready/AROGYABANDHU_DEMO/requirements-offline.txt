@@ -1,0 +1,5 @@
+# Minimum dependencies for local/offline core workflows.
+# Install this once while connected to the internet, then use the offline launcher.
+streamlit>=1.40,<2.0
+SQLAlchemy>=2.0,<3.0
+python-dotenv>=1.0,<2.0
